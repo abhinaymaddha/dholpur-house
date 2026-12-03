@@ -1,6 +1,6 @@
 fastapi==0.162.*
 starlette>=1.10.0         # security floor (FastAPI allows older, vulnerable versions)
-uvicorn[standard]==0.54.*
+uvicorn[standard]==0.55.*
 pydantic-settings==2.*
 psycopg[binary]==3.3.*
 psycopg-pool==3.3.*
